@@ -21,13 +21,7 @@
 
 <img src="./assets/retro/bar-stats.svg" width="100%" alt="STATS" />
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=voldwyce&layout=donut&langs_count=6&bg_color=0a0612&title_color=c9a6ff&text_color=b893ff&border_color=3b2466&border_radius=12" alt="Top languages" />
-
-
-
-</div>
+<img src="./assets/retro/langs.svg" width="100%" alt="LANGSTAT: most used languages" />
 
 <img src="./assets/retro/bar-contrib.svg" width="100%" alt="CONTRIBUTIONS" />
 

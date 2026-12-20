@@ -1,5 +1,3 @@
-<!-- Piel ESCRITORIO 98 (morado). Para usarla, renombra este archivo a README.md. -->
-
 <img src="./assets/win98/desktop.svg" width="100%" alt="voldwyce.exe: Software Engineer · Full-stack · AI tooling" />
 
 <div align="center">
@@ -26,13 +24,7 @@
 
 <img src="./assets/win98/bar-stats.svg" width="100%" alt="System Properties" />
 
-<div align="center">
-<br />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=voldwyce&layout=donut&langs_count=6&bg_color=c0c0c0&title_color=3b1a78&text_color=000000&border_color=808080&border_radius=0" alt="Top languages" />
-
-
-<br /><br />
-</div>
+<img src="./assets/win98/langs.svg" width="100%" alt="Language Usage - System Monitor" />
 
 <img src="./assets/win98/bar-contrib.svg" width="100%" alt="contributions.bmp - Paint" />
 
