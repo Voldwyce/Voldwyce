@@ -1,5 +1,3 @@
-<!-- Piel FULL ASCII (morado). Para usarla, renombra este archivo a README.md. -->
-
 <div align="center">
 
 <img src="./assets/ascii/space.svg" width="100%" alt="ASCII art of a spinning purple ringed planet with an astronaut and the title VOLDWYCE. Software engineer · full-stack · AI tooling." />
@@ -17,15 +15,11 @@
 
 <img src="./assets/ascii/stack.svg" width="100%" alt="stack: PHP, Java, C#, Lua, TypeScript, JavaScript, Python, React, Astro, Tailwind, HTML, Node.js, MySQL, SQLite, Bash, Cloudflare, Docker, Git, Linux, VS Code, Blender" />
 
+<img src="./assets/ascii/projects.svg" width="100%" alt="projects: sparkloom (soon), urfungi, lords-of-steel, python-tools, quantumdoor, voldwyce.github.io" />
+
 <img src="./assets/ascii/bar-stats.svg" width="100%" alt="stats" />
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=voldwyce&layout=donut&langs_count=6&bg_color=0a0612&title_color=c9a6ff&text_color=b893ff&border_color=3b2466&border_radius=12" alt="Top languages" />
-
-
-
-</div>
+<img src="./assets/ascii/langs.svg" width="100%" alt="Most used languages in public repositories" />
 
 <img src="./assets/ascii/bar-contrib.svg" width="100%" alt="contributions" />
 
