@@ -4,7 +4,7 @@
 
 <!-- Sustituye TU_CANAL y TU_INVITE por tus enlaces -->
 <a href="https://voldwyce.github.io"><img src="https://img.shields.io/badge/WEBSITE-0a0612?style=for-the-badge&logo=googlechrome&logoColor=c9a6ff" alt="Website" /></a>
-<a href="https://www.youtube.com/@TU_CANAL"><img src="https://img.shields.io/badge/YOUTUBE-0a0612?style=for-the-badge&logo=youtube&logoColor=c9a6ff" alt="YouTube" /></a>
+<a href="https://www.youtube.com/@Voldwyce"><img src="https://img.shields.io/badge/YOUTUBE-0a0612?style=for-the-badge&logo=youtube&logoColor=c9a6ff" alt="YouTube" /></a>
 <a href="https://discord.gg/TU_INVITE"><img src="https://img.shields.io/badge/DISCORD-0a0612?style=for-the-badge&logo=discord&logoColor=c9a6ff" alt="Discord" /></a>
 <a href="https://github.com/voldwyce?tab=repositories"><img src="https://img.shields.io/badge/REPOS-0a0612?style=for-the-badge&logo=github&logoColor=c9a6ff" alt="Repositories" /></a>
 <img src="https://komarev.com/ghpvc/?username=voldwyce&style=for-the-badge&color=a371f7&label=VISITORS" alt="Visitors" />
