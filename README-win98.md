@@ -29,12 +29,9 @@
 
 <div align="center">
 <br />
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=voldwyce&show_icons=true&bg_color=c0c0c0&title_color=3b1a78&text_color=000000&icon_color=3b1a78&ring_color=3b1a78&border_color=808080&border_radius=0" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=voldwyce&layout=donut&langs_count=6&bg_color=c0c0c0&title_color=3b1a78&text_color=000000&border_color=808080&border_radius=0" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=voldwyce&background=C0C0C0&border=808080&stroke=808080&ring=3B1A78&fire=3B1A78&currStreakNum=000000&sideNums=000000&currStreakLabel=3B1A78&sideLabels=000000&dates=404040&border_radius=0" alt="Streak" />
 
-<img src="https://github-trophies.vercel.app/?username=voldwyce&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
 <br /><br />
 </div>
 
