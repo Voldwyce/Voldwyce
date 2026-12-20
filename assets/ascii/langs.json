@@ -1,8 +1,16 @@
 {
  "Java": 47829,
- "Python": 83990,
+ "Python": 1947173,
  "CSS": 7733,
- "JavaScript": 2328,
- "HTML": 13716,
+ "JavaScript": 83894,
+ "HTML": 172239,
+ "Shell": 1084271,
+ "GDScript": 84277,
+ "TypeScript": 45637,
+ "GDShader": 22678,
+ "Awk": 8448,
+ "C#": 4584,
+ "Go Template": 3384,
+ "Lua": 2652,
  "Kotlin": 343796
 }
