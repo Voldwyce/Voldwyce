@@ -15,7 +15,7 @@
 
 <img src="./assets/ascii/stack.svg" width="100%" alt="stack: PHP, Java, C#, Lua, TypeScript, JavaScript, Python, React, Astro, Tailwind, HTML, Node.js, MySQL, SQLite, Bash, Cloudflare, Docker, Git, Linux, VS Code, Blender" />
 
-<img src="./assets/ascii/projects.svg" width="100%" alt="projects: sparkloom (soon), urfungi, lords-of-steel, python-tools, quantumdoor, voldwyce.github.io" />
+<img src="./assets/ascii/projects.svg" width="100%" alt="projects: sparkloom, urfungi, lords-of-steel, python-tools, quantumdoor, voldwyce.github.io" />
 
 <img src="./assets/ascii/bar-stats.svg" width="100%" alt="stats" />
 

@@ -11,7 +11,7 @@ C1, C2, C3, C4, TXT = "#3b2a5e", "#6b4f9e", "#a371f7", "#e9dcff", "#c9a6ff"
 FS, LH, CH = 18, 28, 18 * 0.602
 IGNORAR = {"ShaderLab", "HLSL", "GLSL", "Batchfile", "Makefile", "Dockerfile", "PowerShell"}
 PROYECTOS = [
-    ("sparkloom", "AI asset pipeline for games: concept → 3D / pixel art / ASCII", "soon"),
+    ("sparkloom", "AI asset pipeline for games: concept → 3D / pixel art / ASCII", "new"),
     ("urfungi", "Android app for mushroom lovers · Kotlin · Jetpack Compose · Firebase", ""),
     ("lords-of-steel", "tactical turn-based RPG with classes and skills · Java", ""),
     ("python-tools", "handy Python scripts: PDF compression, encryption, utilities", ""),
