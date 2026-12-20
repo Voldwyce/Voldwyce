@@ -1,0 +1,39 @@
+name: Pacman
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # una vez al día
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Pacman
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+
+      - name: Pasar los verdes de GitHub a la paleta morada
+        run: |
+          for f in dist/pacman-contribution-graph*.svg; do
+            sed -i -E \
+              -e 's/#0e4429/#3b2a5e/Ig' -e 's/#006d32/#5a3e99/Ig' \
+              -e 's/#26a641/#7d55cc/Ig' -e 's/#39d353/#a371f7/Ig' \
+              -e 's/#9be9a8/#d9c8ff/Ig' -e 's/#40c463/#b893ff/Ig' \
+              -e 's/#30a14e/#8f63e8/Ig' -e 's/#216e39/#5a3e99/Ig' "$f"
+          done
+
+      - name: Publicar en la rama output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
