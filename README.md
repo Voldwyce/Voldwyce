@@ -16,6 +16,12 @@
 
 <img src="./assets/ascii/projects.svg" width="100%" alt="projects: sparkloom, urfungi, lords-of-steel, python-tools, quantumdoor, voldwyce.github.io" />
 
+<img src="./assets/ascii/bar-demo.svg" width="100%" alt="demo" />
+
+<div align="center">
+<a href="https://voldwyce.github.io/QuantumDoor/"><img src="./assets/previews/quantumdoor.webp" width="100%" alt="Quantum Door: a door in a glowing pool under a spiral galaxy opens onto a summer afternoon. Real-time three.js. Click to try it." /></a>
+</div>
+
 <img src="./assets/ascii/bar-stats.svg" width="100%" alt="stats" />
 
 <img src="./assets/ascii/langs.svg" width="100%" alt="Most used languages in public repositories" />
